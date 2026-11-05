@@ -129,6 +129,13 @@ python agent_bench.py --agent [agent name] --config [config file path] [--print-
 - ✅ **LATS** (Ready)
 - ✅ **LLMCompiler** (Ready)
 
+## Acknowledgment
+This research is funded by the generous support from the following organizations:
+- Samsung Research Funding Center of Samsung Electronics (SRFC-IT2402-03)
+- Institute of Information & Communications Technology Planning & Evaluation(IITP) grant funded by the Korea government(MSIT) (No.RS-2024-00438851, (SW Starlab) High-performance Privacy-preserving Machine Learning System and System Software), (No.RS2024-00395134, DPU-Centric Datacenter Architecture for Next-Generation AI Devices), and (No.RS-2025-02264029, Implementation and Validation of an AI Semiconductor-Based Data Center Composable Cluster Infrastructure, 30%)
+
+We appreciate their commitment to advancing research in this field.
+
 ## Citation
 ```bibtex
 @inproceedings{kim2026cost,
